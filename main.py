@@ -32,6 +32,12 @@ the weary-witness voice and lands without explaining itself.
 The beats check below guards the 3% opening, the three sins
 and the resignation punchline, so an edit that drops any of
 them fails loudly instead of shipping a weaker line.
+
+Revision after the first local run: the word-count guard was
+kept beside the character gate because the brief caps the
+line at 25 words even though the sealed gate allows 200
+characters, and the resignation beat is checked explicitly
+so the punchline cannot be softened away in a later edit.
 """
 
 import os
